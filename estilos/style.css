@@ -220,6 +220,11 @@ article {
     gap: 20px;
 }
 
+#projeto-container a {
+    text-decoration: none;
+    color: var(--texto);
+}
+
 #projeto-container .projeto {
     display: flex;
     flex-direction: column;
@@ -284,8 +289,8 @@ footer {
     }
     
     #projeto-container .foto {
-        max-width: 30%;
-        max-height: 200px;    
+        max-width: 100%;
+        max-height: 300px;    
         aspect-ratio: 1/1;
     }
 }
